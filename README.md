@@ -89,12 +89,17 @@ routes/web.php
 Header wajib (huruf kecil, tanpa spasi):
 
 | kode | nama_vendor | biaya | kualitas | waktu | reputasi | kompleksitas |
+
 |------|-------------|--------|----------|--------|-----------|---------------|
+
 
 Contoh isi:
 
+
 | V001 | Vendor A | 7 | 8 | 6 | 9 | 1.0 |
+
 | V002 | Vendor B | 9 | 9 | 9 | 9 | 1.2 |
+
 | V003 | Vendor C | 6 | 8 | 7 | 8 | 1.0 |
 
 ---
