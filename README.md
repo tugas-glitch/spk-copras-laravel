@@ -1,4 +1,5 @@
 <img width="1351" height="635" alt="TAMPILAN" src="https://github.com/user-attachments/assets/40f6c632-d223-4e04-922c-c4c61e38b10d" />
+
 # SPK COPRAS – Vendor Selection System
 
 Aplikasi **Sistem Pendukung Keputusan (SPK)** berbasis **Laravel 10** yang digunakan untuk membantu pemilihan vendor proyek konstruksi menggunakan metode **COPRAS (Complex Proportional Assessment)**.  
