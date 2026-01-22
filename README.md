@@ -1,3 +1,4 @@
+<img width="1351" height="635" alt="TAMPILAN" src="https://github.com/user-attachments/assets/40f6c632-d223-4e04-922c-c4c61e38b10d" />
 # SPK COPRAS – Vendor Selection System
 
 Aplikasi **Sistem Pendukung Keputusan (SPK)** berbasis **Laravel 10** yang digunakan untuk membantu pemilihan vendor proyek konstruksi menggunakan metode **COPRAS (Complex Proportional Assessment)**.  
@@ -60,14 +61,21 @@ Skor Akhir = Skor Dasar × Faktor Kompleksitas
 ## 📁 Struktur Folder Utama
 
 app/
+
 ├── Http/Controllers/CoprasController.php
+
 └── Imports/VendorImport.php
 
 resources/views/
+
 ├── layout.blade.php
+
 ├── input.blade.php
+
 ├── result.blade.php
+
 ├── process.blade.php
+
 └── about.blade.php
 
 routes/web.php
